@@ -253,9 +253,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-shrutisingh24@gmail.com
+nishikantkumar9871@gmail.com
 
-Project Link: [https://github.com/shrutisingh1170/learnstream-ai](https://github.com/shrutisingh1170/learnstream-ai)
+Project Link: [https://github.com//learnstream-ai](https://github.com/NishikantKumar-98/LearnStream_Ai.git)
 
 ---
 
